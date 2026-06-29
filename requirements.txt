@@ -1,0 +1,25 @@
+# Core Email Framework
+emails==0.6.2
+jinja2==3.1.4
+
+# Database Connectivity
+mysql-connector-python==9.1.0
+
+# Environment Variables Management
+python-dotenv==1.0.1
+
+# Optional but Recommended for Professional Emails
+# mjml==0.2.8  # For MJML to HTML compilation (better email design)
+# premailer==3.10.0  # For CSS inlining (better email client compatibility)
+
+# For Logging and Monitoring
+# colorlog==6.8.2  # Colored console logging
+# tqdm==4.66.5  # Progress bars for batch processing
+
+# For Testing (if you plan to add tests)
+# pytest==8.3.3
+# pytest-cov==5.0.0
+
+# For Async Support (if using async)
+# aiosmtplib==3.0.2
+# email-validator==2.2.0

@@ -1,0 +1,283 @@
+# ============================================
+# Python
+# ============================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+*.pyo
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+test-reports/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# ============================================
+# Environment & Secrets
+# ============================================
+
+# Environment variables (CRITICAL!)
+.env
+.env.local
+.env.*.local
+*.env
+secrets/
+secrets.yaml
+config/secrets.yml
+
+# Credentials files
+credentials.json
+client_secret.json
+service-account.json
+*.pem
+*.key
+*.crt
+*.p12
+
+# ============================================
+# IDE / Editor
+# ============================================
+
+# VS Code
+.vscode/
+*.code-workspace
+.vscode-test/
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.~*
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+
+# ============================================
+# Operating System
+# ============================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+Thumbs.db
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ============================================
+# Databases
+# ============================================
+
+# SQLite
+*.db
+*.sqlite
+*.sqlite3
+
+# MySQL
+*.sql
+*.dump
+mysql-data/
+db-data/
+
+# ============================================
+# Logs
+# ============================================
+
+# Log files
+logs/
+*.log
+logfile.log
+access.log
+error.log
+debug.log
+
+# ============================================
+# Temporary Files
+# ============================================
+
+# Temp folders
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+
+# ============================================
+# Email Templates (Compiled)
+# ============================================
+
+# If you use MJML, compiled HTML files might be generated
+templates/email/compiled/
+*.html.compiled
+
+# Email attachments (if you save them locally)
+attachments/
+email_attachments/
+
+# ============================================
+# Application Specific
+# ============================================
+
+# Your moderation system specific files
+notification_cache/
+batch_reports/
+*.report.json
+*.batch.json
+email_queue/
+pending_emails/
+
+# Backup of sent emails (if you keep them)
+sent_emails_backup/
+
+# ============================================
+# Docker
+# ============================================
+
+# Docker
+docker-compose.override.yml
+.dockerignore
+docker-data/
+*.pid
+
+# ============================================
+# Misc
+# ============================================
+
+# Coverage.py
+.coverage
+htmlcov/
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# pytype
+.pytype/
+
+# Cython
+cython_debug/
+
+# Profiling
+.prof
+*.prof
+
+# ============================================
+# Package Manager
+# ============================================
+
+# Poetry
+poetry.lock
+
+# pipenv
+Pipfile.lock
+
+# pdm
+.pdm.toml
+__pypackages__/
+
+# ============================================
+# Virtual Environments
+# ============================================
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+pythonenv*
+.env/
+.venv/
+virtualenv/
+
+# Conda
+.conda/
+.anaconda/
+
+# ============================================
+# Your Project Specific (Add as needed)
+# ============================================
+
+# Uncomment and add your project-specific files
+# *.db-shm
+# *.db-wal
+# *.pid
